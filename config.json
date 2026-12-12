@@ -7,7 +7,7 @@
   "horaires": {
     "override": [
       { "start": "10:00", "end": "10:00" },
-      { "start": "14:00", "end": "19:00" }
+      { "start": "11:50", "end": "19:00" }
     ],
 
     "vacances": [
